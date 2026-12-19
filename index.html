@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosheen Yousaf — Premium UI/UX Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Nosheen Yousaf, a UI/UX Designer crafting intuitive, clean, and modern digital experiences.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Interactive Particles Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Ambient Blurred Teal Blobs -->
+  <div class="ambient-blob blob-1"></div>
+  <div class="ambient-blob blob-2"></div>
+  <div class="ambient-blob blob-3"></div>
+
+  <!-- Corner Dotted Grid Decorative Patterns -->
+  <div class="dotted-pattern pattern-top-left"></div>
+  <div class="dotted-pattern pattern-bottom-right"></div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar-header" id="navbar">
+    <div class="nav-container">
+      <!-- Monogram + Brand Name -->
+      <a href="#home" class="brand-logo">
+        <div class="monogram-badge">
+          <span>N</span>
+          <div class="monogram-sparkle">✦</div>
+        </div>
+        <span class="brand-name">Nosheen Yousaf</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+          <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+          <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Navbar Right CTA -->
+      <div class="nav-actions">
+        <!-- Dark / Light Theme Toggle -->
+<button
+  class="theme-toggle"
+  id="theme-toggle"
+  type="button"
+  aria-label="Toggle dark mode"
+  aria-pressed="false"
+>
+  <i class="fa-solid fa-moon theme-icon"></i>
+</button>
+        <a href="#contact" class="minimal-fill-cta nav-minimal-cta" id="nav-cta-btn">
+          <span class="cta-fill"></span>
+          <span class="cta-sheen"></span>
+          <span class="cta-text">Let's Connect</span>
+          <i class="fa-solid fa-arrow-right cta-arrow"></i>
+        </a>
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="mobile-cta-btn">
+        <span>Let's Connect</span>
+        <span>✦</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Hero Section (Strictly 100vh on Desktop) -->
+  <section class="hero-section" id="home">
+    <div class="hero-container">
+      
+      <!-- LEFT CONTENT COLUMN -->
+      <div class="hero-content">
+        
+        <!-- Small Badge -->
+        <div class="hero-badge fade-in-up" style="--delay: 0.2s;">
+          <span class="badge-dot">●</span>
+          <span class="badge-text">UI/UX DESIGNER</span>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="hero-heading fade-in-up" style="--delay: 0.35s;">
+          <span class="heading-greeting">Hi, I'm</span>
+          <span class="heading-name">
+            Nosheen Yousaf
+            <svg class="name-underline-svg" viewBox="0 0 280 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 14C50 6 150 4 276 12" stroke="url(#teal-grad)" stroke-width="4" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="teal-grad" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#0F9DA8"/>
+                  <stop offset="1" stop-color="#087F89"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span class="name-sparkle">✦</span>
+          </span>
+        </h1>
+
+        <!-- Typing Animation Wrapper -->
+        <div class="typing-wrapper fade-in-up" style="--delay: 0.5s;">
+          <span class="typing-prefix">I </span>
+          <span class="typing-text" id="typing-text"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <!-- Short Description -->
+        <p class="hero-description fade-in-up" style="--delay: 0.65s;">
+          I create clean, modern and user-friendly digital experiences that make an impact.
+        </p>
+
+        <!-- Primary CTA -->
+        <div class="hero-cta-wrapper fade-in-up" style="--delay: 0.8s;">
+          <a href="#projects" class="minimal-fill-cta hero-minimal-cta" id="hero-cta-btn">
+            <span class="cta-fill"></span>
+            <span class="cta-sheen"></span>
+            <span class="cta-text">View Work</span>
+            <i class="fa-solid fa-arrow-right cta-arrow"></i>
+          </a>
+        </div>
+
+        <!-- Social Links Container -->
+        <div class="social-section fade-in-up" style="--delay: 0.95s;">
+          <div class="social-label">
+            <span>Let's Connect</span>
+            <span class="label-sparkle">✦</span>
+            <svg class="label-dashed-line" width="40" height="12" viewBox="0 0 40 12" fill="none">
+              <path d="M2 10C12 2 28 2 38 8" stroke="#0F9DA8" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/in/nosheen-yousaf-b77180422/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+              <span class="tooltip">LinkedIn</span>
+            </a>
+            <a href="https://www.instagram.com/uxfl.ow?igsh=MTQzaGRoeTdobmpraw%3D%3D" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+              <span class="tooltip">Instagram</span>
+            </a>
+            <a href="https://www.behance.net/nosheenyousaf" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Behance">
+              <i class="fa-brands fa-behance"></i>
+              <span class="tooltip">Behance</span>
+            </a>
+            <a href="mailto:nosheenyousaf71@gmail.com" class="social-icon-btn" aria-label="Email">
+              <i class="fa-regular fa-envelope"></i>
+              <span class="tooltip">Email</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT VISUAL COLUMN (USER'S 3D CHARACTER + ANIMATED AURA & SPARKLES) -->
+      <div class="hero-visual">
+        
+        <!-- Floating Teal Orbs Container & Soft Light Trails -->
+        <div class="hero-orbs-layer" id="hero-orbs-layer"></div>
+        <svg class="hero-light-trails" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M 80 160 Q 200 60 360 180" stroke="url(#energy-trail-1)" stroke-width="1.6" stroke-linecap="round" opacity="0.4"/>
+          <path d="M 110 370 Q 270 440 420 310" stroke="url(#energy-trail-2)" stroke-width="1.3" stroke-linecap="round" opacity="0.3"/>
+          <defs>
+            <linearGradient id="energy-trail-1" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#0F9DA8" stop-opacity="0"/>
+              <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.65"/>
+              <stop offset="1" stop-color="#0F9DA8" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="energy-trail-2" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#087F89" stop-opacity="0"/>
+              <stop offset="0.5" stop-color="#14B8A6" stop-opacity="0.5"/>
+              <stop offset="1" stop-color="#087F89" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="hero-aura-glow"></div>
+
+        <!-- Floating Sparkles & Design Elements Around Image -->
+        <div class="hero-sparks-layer">
+          <div class="hero-spark spark-1">✦</div>
+          <div class="hero-spark spark-2">✦</div>
+          <div class="hero-spark spark-3"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div class="hero-spark spark-4">✦</div>
+          <div class="hero-spark spark-5"><i class="fa-solid fa-code"></i></div>
+        </div>
+
+        <!-- Main Standalone Transparent 3D Character -->
+        <div class="character-wrapper fade-in-up" id="parallax-character" style="--delay: 0.4s;">
+          <img src="assets/hero_character_user.png" alt="Nosheen Yousaf 3D Character" class="hero-character-img" id="hero-character-img">
+          <div class="hero-image-glare" id="hero-image-glare"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Scroll Indicator at Bottom Center of 100vh Hero -->
+    <div class="scroll-indicator fade-in-up" style="--delay: 1.1s;">
+      <a href="#about" class="scroll-link" aria-label="Scroll to explore">
+        <div class="mouse-icon">
+          <div class="mouse-wheel"></div>
+        </div>
+        <span class="scroll-text">Scroll to explore</span>
+        <i class="fa-solid fa-chevron-down scroll-arrow"></i>
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ==========================================================================
+       SOFT SKILLS MOVING MARQUEE STRIP (Hero Divider Ribbon)
+       ========================================================================== -->
+  <div class="soft-skills-marquee-strip reveal-fade-up" id="soft-skills-marquee">
+    
+    <!-- Background Ambient Dots Matching Hero Particles -->
+    <div class="marquee-bg-dots">
+      <span class="m-dot dot-1"></span>
+      <span class="m-dot dot-2"></span>
+      <span class="m-dot dot-3"></span>
+    </div>
+
+    <div class="marquee-track">
+      
+      <!-- Primary Marquee Skill Set -->
+      <div class="marquee-content">
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Communication</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Teamwork</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">•</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Problem Solving</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Time Management</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">•</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Attention to Detail</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Adaptability</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">•</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Fast Learner</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+      </div>
+
+      <!-- Duplicated Marquee Skill Set (Seamless Infinite Loop) -->
+      <div class="marquee-content" aria-hidden="true">
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Communication</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Teamwork</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">•</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Problem Solving</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Time Management</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">•</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Attention to Detail</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Adaptability</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">•</span>
+
+        <span class="marquee-item-wrap">
+          <span class="marquee-item">Fast Learner</span>
+          <span class="item-underline"></span>
+        </span>
+        <span class="marquee-sep">✦</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PLACEHOLDER SECTIONS FOR SMOOTH SCROLL & SCROLLSPY -->
+
+  <!-- About Me Section (Strictly ~100vh Desktop Layout with Seamless Background Animation) -->
+  <section class="about-section" id="about">
+    <!-- Ambient Soft Teal Blobs for About Section -->
+    <div class="ambient-blob about-blob-1"></div>
+    <div class="ambient-blob about-blob-2"></div>
+    <div class="dotted-pattern pattern-top-right"></div>
+    <div class="dotted-pattern pattern-bottom-left"></div>
+
+    <div class="about-container">
+      
+      <!-- Main Two-Column Viewport Content (42% / 58%) -->
+      <div class="about-grid">
+        
+        <!-- LEFT COLUMN: Profile Visual Presentation ONLY -->
+        <div class="about-visual reveal-fade-up" style="--delay: 0.1s;">
+          <div class="about-aura-glow"></div>
+          <div class="about-aura-ring"></div>
+          
+          <!-- Floating Sparkles around Profile -->
+          <div class="about-sparks-layer">
+            <div class="about-spark spark-a">✦</div>
+            <div class="about-spark spark-b">✦</div>
+            <div class="about-spark spark-c">✦</div>
+            <div class="about-spark spark-d">✦</div>
+          </div>
+
+          <!-- Main Standalone Transparent Profile PNG -->
+          <!-- Interactive Profile Image -->
+<div class="about-image-wrapper" id="parallax-about-img">
+
+  <!-- Original Profile Image -->
+  <img
+    src="assets/about_profile.png"
+    alt="Nosheen Yousaf UI/UX Designer Profile"
+    class="about-profile-img profile-base-img"
+  >
+
+  <!-- Futuristic Hover Version -->
+  <div class="profile-hover-reveal" aria-hidden="true">
+    <img
+      src="assets/about_profile_hover.png"
+      alt=""
+      class="profile-hover-img"
+    >
+  </div>
+
+  <!-- Soft glowing reveal edge -->
+  <div class="profile-reveal-glow" aria-hidden="true"></div>
+
+</div>
+        </div>
+
+        <!-- RIGHT COLUMN: Header, Description & Info Cards Grid -->
+        <div class="about-content">
+          
+          <!-- Section Eyebrow & Title (Relocated to Right Side) -->
+          <div class="about-header reveal-fade-up" style="--delay: 0.15s;">
+            <div class="about-eyebrow">
+              <span class="eyebrow-sparkle">✦</span>
+              <span>ABOUT ME</span>
+              <span class="eyebrow-sparkle">✦</span>
+            </div>
+            <h2 class="about-heading">
+              <span class="heading-greeting">I'm</span>
+              <span class="heading-name">
+                Nosheen Yousaf
+                <svg class="name-underline-svg" viewBox="0 0 280 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 14C50 6 150 4 276 12" stroke="url(#teal-grad-about)" stroke-width="4" stroke-linecap="round"/>
+                  <defs>
+                    <linearGradient id="teal-grad-about" x1="0" y1="0" x2="280" y2="0" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#0F9DA8"/>
+                      <stop offset="1" stop-color="#087F89"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <span class="name-sparkle">✦</span>
+              </span>
+            </h2>
+          </div>
+
+          <!-- About Description Paragraphs -->
+          <div class="about-description-box reveal-fade-up" style="--delay: 0.25s;">
+            <p class="about-description-lead">
+              A passionate UI/UX Designer who creates clean, modern and user-friendly digital experiences.
+            </p>
+            <p class="about-description-body">
+              I design intuitive websites and mobile applications, focusing on user needs, visual consistency, and seamless interactions.
+            </p>
+          </div>
+
+          <!-- Grid of 6 Compact Information Cards -->
+          <div class="info-cards-grid">
+            
+            <!-- Card 1: Name -->
+            <div class="info-card reveal-card" style="--delay: 0.35s;">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-user"></i>
+              </div>
+              <div class="info-card-text">
+                <span class="info-card-label">Name</span>
+                <span class="info-card-value">Nosheen Yousaf</span>
+              </div>
+            </div>
+
+            <!-- Card 2: Father Name -->
+            <div class="info-card reveal-card" style="--delay: 0.4s;">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-id-card"></i>
+              </div>
+              <div class="info-card-text">
+                <span class="info-card-label">Father Name</span>
+                <span class="info-card-value">Muhammad Yousaf</span>
+              </div>
+            </div>
+
+            <!-- Card 3: Profession -->
+            <div class="info-card reveal-card" style="--delay: 0.45s;">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-briefcase"></i>
+              </div>
+              <div class="info-card-text">
+                <span class="info-card-label">Profession</span>
+                <span class="info-card-value">UI/UX Designer</span>
+              </div>
+            </div>
+
+            <!-- Card 4: Specialization -->
+            <div class="info-card reveal-card" style="--delay: 0.5s;">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-bullseye"></i>
+              </div>
+              <div class="info-card-text">
+                <span class="info-card-label">Specialization</span>
+                <span class="info-card-value">Website & Mobile App Design</span>
+              </div>
+            </div>
+
+            <!-- Card 5: Tools -->
+            <div class="info-card reveal-card" style="--delay: 0.55s;">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+              </div>
+              <div class="info-card-text">
+                <span class="info-card-label">Tools</span>
+                <span class="info-card-value">Figma • Photoshop • Canva</span>
+              </div>
+            </div>
+
+            <!-- Card 6: Location -->
+            <div class="info-card reveal-card" style="--delay: 0.6s;">
+              <div class="info-card-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="info-card-text">
+                <span class="info-card-label">Location</span>
+                <span class="info-card-value">Rawalpindi, Pakistan</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Bottom Creative Decorative Flow Accent (Subtle, elegant background continuation) -->
+      <div class="about-decorative-flow reveal-fade-up" style="--delay: 0.65s;">
+        <svg class="flow-line-svg" viewBox="0 0 800 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 15 Q 200 0, 400 15 T 800 15" stroke="url(#flow-teal-grad)" stroke-width="2" stroke-dasharray="8 8" fill="none"/>
+          <defs>
+            <linearGradient id="flow-teal-grad" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#0F9DA8" stop-opacity="0.05"/>
+              <stop offset="0.5" stop-color="#0F9DA8" stop-opacity="0.6"/>
+              <stop offset="1" stop-color="#087F89" stop-opacity="0.05"/>
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div class="flow-accent-center">
+          <span class="flow-dot">●</span>
+          <span class="flow-sparkle">✦</span>
+          <span class="accent-text">Nosheen Yousaf ♥</span>
+          <span class="flow-sparkle">✦</span>
+          <span class="flow-dot">●</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MY EXPERTISE SECTION (4x2 Skill Grid & Compact Learning Strip)
+       ========================================================================== -->
+  <section class="skills-section" id="skills">
+    <!-- Ambient Soft Teal Blobs for Background Continuation -->
+    <div class="ambient-blob skills-blob-1"></div>
+    <div class="ambient-blob skills-blob-2"></div>
+    <div class="dotted-pattern pattern-top-left-skills"></div>
+    <div class="dotted-pattern pattern-bottom-right-skills"></div>
+
+    <div class="skills-container">
+      
+      <!-- Section Header -->
+      <div class="skills-header reveal-fade-up">
+        <div class="skills-eyebrow">
+          <span class="eyebrow-sparkle">✦</span>
+          <span>MY EXPERTISE</span>
+          <span class="eyebrow-sparkle">✦</span>
+        </div>
+        <h2 class="skills-heading">
+          <span class="heading-dark">Design Skills</span>
+        </h2>
+        <p class="skills-subtitle">
+          The core skills I use to create clean, intuitive and user-focused digital experiences.
+        </p>
+      </div>
+
+      <!-- MAIN 4x2 SKILL GRID (STRICTLY 8 SKILLS) -->
+      <div class="skills-expertise-grid reveal-fade-up" style="--delay: 0.15s;">
+        
+        <!-- Skill 1: Figma -->
+        <div class="expertise-skill-card" style="--card-index: 1;">
+          <div class="card-icon-wrap">
+            <i class="fa-brands fa-figma card-icon"></i>
+          </div>
+          <h3 class="card-skill-title">Figma</h3>
+          <p class="card-skill-desc">Interface design & component architecture</p>
+          <div class="card-accent-line"></div>
+        </div>
+
+        <!-- Skill 2: Wireframing -->
+        <div class="expertise-skill-card" style="--card-index: 2;">
+          <div class="card-icon-wrap">
+            <i class="fa-solid fa-border-all card-icon"></i>
+          </div>
+          <h3 class="card-skill-title">Wireframing</h3>
+          <p class="card-skill-desc">Structuring interfaces before visual design</p>
+          <div class="card-accent-line"></div>
+        </div>
+
+        <!-- Skill 3: High-Fidelity UI Design -->
+        <div class="expertise-skill-card" style="--card-index: 3;">
+          <div class="card-icon-wrap">
+            <i class="fa-solid fa-laptop-code card-icon"></i>
+          </div>
+          <h3 class="card-skill-title">High-Fidelity UI Design</h3>
+          <p class="card-skill-desc">Clean, scalable & intuitive interfaces</p>
+          <div class="card-accent-line"></div>
+        </div>
+
+        <!-- Skill 4: Interactive Prototyping -->
+        <div class="expertise-skill-card" style="--card-index: 4;">
+          <div class="card-icon-wrap">
+            <i class="fa-solid fa-hand-pointer card-icon"></i>
+          </div>
+          <h3 class="card-skill-title">Interactive Prototyping</h3>
+          <p class="card-skill-desc">Clickable product flows & micro-interactions</p>
+          <div class="card-accent-line"></div>
+        </div>
+
+        <!-- Skill 5: User Flows -->
+        <div class="expertise-skill-card" style="--card-index: 5;">
+          <div class="card-icon-wrap">
+            <i class="fa-solid fa-sitemap card-icon"></i>
+          </div>
+          <h3 class="card-skill-title">User Flows</h3>
+          <p class="card-skill-desc">Mapping seamless & logical user journeys</p>
+          <div class="card-accent-line"></div>
+        </div>
+
+       <!-- Skill 6: Web App Design -->
+<div class="expertise-skill-card" style="--card-index: 6;">
+  <div class="card-icon-wrap">
+    <i class="fa-solid fa-globe card-icon"></i>
+  </div>
+
+  <h3 class="card-skill-title">Web App Design</h3>
+
+  <p class="card-skill-desc">
+    Modern, intuitive & responsive web application interfaces
+  </p>
+
+  <div class="card-accent-line"></div>
+</div>
+
+        <!-- Skill 7: Mobile App Design -->
+        <div class="expertise-skill-card" style="--card-index: 7;">
+          <div class="card-icon-wrap">
+            <i class="fa-solid fa-mobile-screen-button card-icon"></i>
+          </div>
+          <h3 class="card-skill-title">Mobile App Design</h3>
+          <p class="card-skill-desc">Crafting iOS & Android experiences</p>
+          <div class="card-accent-line"></div>
+        </div>
+
+        <!-- Skill 8: Responsive Design -->
+        <div class="expertise-skill-card" style="--card-index: 8;">
+          <div class="card-icon-wrap">
+            <i class="fa-solid fa-display card-icon"></i>
+          </div>
+          <h3 class="card-skill-title">Responsive Design</h3>
+          <p class="card-skill-desc">Seamless layouts across all screens</p>
+          <div class="card-accent-line"></div>
+        </div>
+
+      </div>
+
+      <!-- COMPACT BOTTOM HIGHLIGHT AREA -->
+      <div class="skills-learning-strip reveal-fade-up" style="--delay: 0.3s;">
+        <div class="strip-quote-block">
+          <span class="strip-eyebrow">✦ Always Learning</span>
+          <p class="strip-quote-text">
+            “Continuously improving my design skills and exploring better ways to create meaningful experiences.”
+          </p>
+        </div>
+        
+        <div class="strip-stats-block">
+          <div class="strip-stat-item">
+            <span class="stat-number">30+</span>
+            <span class="stat-label">Projects Designed</span>
+          </div>
+          <div class="strip-stat-divider"></div>
+          <div class="strip-stat-item">
+            <span class="stat-number">10+</span>
+            <span class="stat-label">Clients</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROJECTS SECTION — TWO LAPTOP PROJECT SHOWCASE + EXPLORE ALL PROJECTS
+       ========================================================================== -->
+  <section class="projects-stage-section" id="projects">
+    <!-- Ambient Background Details -->
+    <div class="ambient-blob projects-blob-1"></div>
+    <div class="ambient-blob projects-blob-2"></div>
+    <div class="dotted-pattern pattern-top-right-projects"></div>
+    <div class="dotted-pattern pattern-bottom-left-projects"></div>
+
+    <div class="projects-showcase-container">
+      
+      <!-- SECTION HEADER -->
+      <div class="projects-header">
+        <div class="projects-eyebrow">
+          <span class="eyebrow-sparkle">✦</span>
+          <span>SELECTED WORK</span>
+          <span class="eyebrow-sparkle">✦</span>
+        </div>
+        
+        <h2 class="projects-heading">
+          <span class="heading-dark">My Projects</span>
+          <span class="heading-sparkle">✦</span>
+        </h2>
+        
+        <p class="projects-subtitle">
+          A few interfaces I've designed with purpose, clarity and creativity.
+        </p>
+      </div>
+
+      <!-- TWO LAPTOP SHOWCASE GRID (LEFT + RIGHT) -->
+      <div class="featured-laptops-grid" id="featured-projects-container">
+        
+        <!-- Project cards are rendered from projectsData in script.js -->
+
+      </div>
+
+      <!-- EXPLORE ALL PROJECTS PROMINENT CTA BUTTON -->
+      <div class="explore-all-cta-wrap">
+        <button type="button" class="btn-explore-all-projects" id="btn-explore-all-projects" aria-label="Explore All Projects">
+          <span>EXPLORE ALL PROJECTS</span>
+          <span class="btn-main-arrow">↗</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       DEDICATED ALL PROJECTS FULL-SCREEN WORKSPACE OVERLAY
+       ========================================================================== -->
+  <div class="all-projects-overlay" id="all-projects-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="all-proj-title">
+    <div class="all-projects-backdrop" id="all-projects-backdrop"></div>
+    <div class="all-projects-panel" id="all-projects-panel">
+      
+      <!-- Top Sticky Navigation Bar -->
+      <header class="all-projects-nav">
+        <button type="button" class="all-projects-back-btn" id="all-projects-close-btn" aria-label="Back to Portfolio">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>BACK TO PORTFOLIO</span>
+        </button>
+        <div class="all-projects-nav-badge">
+          <span class="nav-sparkle">✦</span>
+          <span>PROJECT ARCHIVE</span>
+        </div>
+      </header>
+
+      <!-- Scrollable Projects Archive Body -->
+      <main class="all-projects-body" id="all-projects-body">
+        <div class="all-projects-intro">
+          <div class="archive-eyebrow">✦ ALL WORK ✦</div>
+          <h2 class="archive-heading" id="all-proj-title">My Projects</h2>
+          <p class="archive-subtitle">All the work in one place. Explore case studies, design systems and interactive prototypes.</p>
+        </div>
+
+        <!-- 2-Column Grid on Desktop, 1-Column on Mobile -->
+        <div class="all-projects-grid" id="all-projects-grid">
+          <!-- Dynamically populated from projectsData -->
+        </div>
+
+        <!-- Bottom Return Button -->
+        <div class="all-projects-bottom-action">
+          <button type="button" class="all-projects-bottom-back-btn" id="all-projects-bottom-close-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            <span>BACK TO PORTFOLIO</span>
+          </button>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+       FULL-SCREEN CASE STUDY OVERLAY / DETAIL PRESENTATION
+       ========================================================================== -->
+  <div class="case-study-overlay" id="case-study-overlay" aria-hidden="true" role="dialog" aria-labelledby="cs-title">
+    <!-- Backdrop Blur Overlay -->
+    <div class="cs-backdrop" id="cs-backdrop"></div>
+
+    <!-- Case Study Container Panel -->
+    <div class="cs-container" id="cs-container">
+      
+      <!-- Top Sticky Header -->
+      <header class="cs-header">
+        <div class="cs-header-meta">
+          <span class="cs-badge" id="cs-number-tag">01 / CASE STUDY</span>
+          <div class="cs-header-titles">
+            <h2 class="cs-title" id="cs-title">Care Clinic</h2>
+            <span class="cs-category" id="cs-category">Healthcare Website Design</span>
+          </div>
+        </div>
+
+        <button class="cs-close-btn" id="cs-close-btn" aria-label="Close Case Study">
+          <span class="close-icon">✕</span>
+          <span class="close-text">Close Case Study</span>
+        </button>
+      </header>
+
+      <!-- Scrollable Case Study Body -->
+      <div class="cs-body" id="cs-body">
+        
+        <!-- Interactive Vertical Progress Line on Left -->
+        <div class="cs-progress-track">
+          <div class="cs-progress-line" id="cs-progress-line"></div>
+        </div>
+
+        <div class="cs-content-wrapper">
+          
+          <!-- Hero Split Section -->
+          <div class="cs-hero-split">
+            <!-- Left: Hero Mockup Visual -->
+            <div class="cs-hero-visual">
+              <div class="cs-aura-glow"></div>
+              <div class="cs-orbit-ring"></div>
+              <div class="cs-mockup-wrap">
+                <img src="assets/careclinic_full.jpg" alt="Case Study Hero Mockup" class="cs-mockup-img" id="cs-hero-img">
+              </div>
+            </div>
+
+            <!-- Right: Overview & Info Cards Grid -->
+            <div class="cs-hero-info">
+              <span class="cs-section-badge">OVERVIEW</span>
+              <h3 class="cs-section-heading">Project Overview</h3>
+              
+              <p class="cs-overview-text" id="cs-overview-text">
+                Designed a clean and modern pharmacy mobile application in Figma. Created wireframes, high-fidelity screens, and interactive prototypes. Used Auto Layout, reusable components, and consistent design patterns.
+              </p>
+
+              <!-- 4 Metadata Info Cards -->
+              <div class="cs-meta-grid">
+                <div class="cs-meta-card">
+                  <span class="meta-label">ROLE</span>
+                  <span class="meta-val" id="cs-meta-role">UI/UX Designer</span>
+                </div>
+                <div class="cs-meta-card">
+                  <span class="meta-label">TOOLS</span>
+                  <span class="meta-val" id="cs-meta-tools">Figma</span>
+                </div>
+                <div class="cs-meta-card">
+                  <span class="meta-label">PROJECT TYPE</span>
+                  <span class="meta-val" id="cs-meta-type">Mobile App Design</span>
+                </div>
+                <div class="cs-meta-card">
+                  <span class="meta-label">FOCUS</span>
+                  <span class="meta-val" id="cs-meta-focus">User-friendly interface and seamless experience</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section Separator Line -->
+          <div class="cs-divider"></div>
+
+          <!-- 3 Visual Storytelling Sections -->
+          <div class="cs-story-sections">
+            <div class="cs-story-top-header">
+              <span class="cs-section-badge">PROCESS</span>
+              <h3 class="cs-story-main-title">Design Process & Visual Story</h3>
+            </div>
+
+            <!-- Minimal 3-Column Story Grid -->
+            <div class="cs-story-grid">
+              
+              <!-- Story Section 1 -->
+              <section class="cs-story-block" id="cs-story-1">
+                <div class="story-header">
+                  <span class="story-num">01</span>
+                  <h4 class="story-heading" id="cs-story-1-title">01 — Wireframes</h4>
+                </div>
+                <p class="story-desc" id="cs-story-1-desc">
+                  Initial wireframing and user experience layout mapping for rapid iteration.
+                </p>
+                <div class="story-visual-box">
+                  <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=800&q=80" alt="Wireframe Showcase" class="story-img" id="cs-story-1-img">
+                </div>
+              </section>
+
+              <!-- Story Section 2 -->
+              <section class="cs-story-block" id="cs-story-2">
+                <div class="story-header">
+                  <span class="story-num">02</span>
+                  <h4 class="story-heading" id="cs-story-2-title">02 — High-Fidelity UI</h4>
+                </div>
+                <p class="story-desc" id="cs-story-2-desc">
+                  Crafting pixel-perfect visual components, color palettes, and typography tokens.
+                </p>
+                <div class="story-visual-box">
+                  <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="High-Fidelity UI Showcase" class="story-img" id="cs-story-2-img">
+                </div>
+              </section>
+
+              <!-- Story Section 3 -->
+              <section class="cs-story-block" id="cs-story-3">
+                <div class="story-header">
+                  <span class="story-num">03</span>
+                  <h4 class="story-heading" id="cs-story-3-title">03 — Interactive Prototype</h4>
+                </div>
+                <p class="story-desc" id="cs-story-3-desc">
+                  Connecting interactive flows, micro-interactions, and smart animation transitions.
+                </p>
+                <div class="story-visual-box">
+                  <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80" alt="Interactive Prototype Showcase" class="story-img" id="cs-story-3-img">
+                </div>
+              </section>
+
+            </div>
+
+          </div>
+
+          <!-- Bottom Close CTA -->
+          <div class="cs-bottom-footer">
+            <button class="cs-bottom-close-btn" id="cs-bottom-close-btn">
+              <i class="fa-solid fa-arrow-left"></i>
+              <span>Back to Projects Showcase</span>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       LET'S CONNECT — THE DIGITAL DESK EDITORIAL SECTION
+       ========================================================================== -->
+  <!-- ==========================================================================
+       LET'S CONNECT — CREATIVE CONTACT STUDIO SECTION
+       ========================================================================== -->
+  <section class="desk-connect-section studio-connect-section" id="contact">
+    
+    <!-- Option A: Subtle Abstract Teal Orbit Decorative Accent -->
+    <div class="studio-orbit-bg" aria-hidden="true">
+      <div class="studio-orbit-ring"></div>
+      <div class="studio-orbit-dot"></div>
+    </div>
+
+    <div class="desk-connect-container studio-connect-container">
+      
+      <!-- 1 & 2 & 3. Hero-Style Contact Header -->
+      <div class="desk-header studio-header text-center reveal-fade-up">
+        <div class="desk-badge studio-badge">
+          <span class="badge-sparkle">✦</span>
+          <span>LET'S CONNECT</span>
+          <span class="badge-sparkle">✦</span>
+        </div>
+        
+        <h2 class="desk-title studio-title">
+          Let’s Create Something <span class="teal-gradient-text">Beautiful Together</span>
+        </h2>
+        
+        <p class="desk-subtitle studio-subtitle">
+          Have an idea, project or collaboration in mind? Let’s turn it into something meaningful.
+        </p>
+      </div>
+
+      <!-- 4. Signature Large CTA Card Panel -->
+      <div class="studio-cta-panel reveal-fade-up" style="--delay: 0.15s;">
+        <a href="mailto:nosheenyousaf71@gmail.com" class="studio-cta-link" aria-label="Start a conversation with Nosheen Yousaf">
+          <div class="studio-cta-content">
+            <div class="studio-cta-top">
+              <span class="studio-cta-badge">HAVE A PROJECT IN MIND?</span>
+              <div class="studio-cta-arrow-box">
+                <i class="fa-solid fa-arrow-up-right-from-square studio-cta-arrow"></i>
+              </div>
+            </div>
+            
+            <p class="studio-cta-heading">
+              Let’s turn your idea into something <span class="studio-highlight">meaningful, useful &amp; beautiful.</span>
+            </p>
+            
+            <div class="studio-cta-action">
+              <span class="action-btn-text">START A CONVERSATION</span>
+              <i class="fa-solid fa-arrow-right action-btn-arrow"></i>
+            </div>
+          </div>
+          <div class="studio-cta-glow"></div>
+        </a>
+      </div>
+
+      <!-- 6 & 7. 2x2 Contact Information Grid -->
+      <div class="studio-contact-grid reveal-fade-up" style="--delay: 0.25s;">
+        
+        <!-- Card 1: EMAIL -->
+        <a href="mailto:nosheenyousaf71@gmail.com" class="studio-info-card card-email">
+          <div class="card-header">
+            <div class="card-label-wrap">
+              <i class="fa-regular fa-envelope card-icon"></i>
+              <span class="card-label">EMAIL</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
+          </div>
+          <span class="card-value">nosheenyousaf71@<wbr>gmail.com</span>
+          <div class="card-hover-border"></div>
+        </a>
+
+        <!-- Card 2: LOCATION -->
+        <a href="https://maps.google.com/?q=Rawalpindi,Pakistan" target="_blank" rel="noopener noreferrer" class="studio-info-card card-location">
+          <div class="card-header">
+            <div class="card-label-wrap">
+              <i class="fa-solid fa-location-dot card-icon"></i>
+              <span class="card-label">LOCATION</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
+          </div>
+          <span class="card-value">Rawalpindi, Pakistan</span>
+          <div class="card-hover-border"></div>
+        </a>
+
+        <!-- Card 3: LINKEDIN -->
+        <a href="https://www.linkedin.com/in/nosheen-yousaf-b77180422/" target="_blank" rel="noopener noreferrer" class="studio-info-card card-linkedin">
+          <div class="card-header">
+            <div class="card-label-wrap">
+              <i class="fa-brands fa-linkedin-in card-icon"></i>
+              <span class="card-label">LINKEDIN</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
+          </div>
+          <span class="card-value">Nosheen Yousaf</span>
+          <div class="card-hover-border"></div>
+        </a>
+
+        <!-- Card 4: INSTAGRAM -->
+        <a href="https://www.instagram.com/uxfl.ow?igsh=MTQzaGRoeTdobmpraw%3D%3D" target="_blank" rel="noopener noreferrer" class="studio-info-card card-instagram">
+          <div class="card-header">
+            <div class="card-label-wrap">
+              <i class="fa-brands fa-instagram card-icon"></i>
+              <span class="card-label">INSTAGRAM</span>
+            </div>
+            <i class="fa-solid fa-arrow-up-right-from-square card-arrow"></i>
+          </div>
+          <span class="card-value">@uxfl.ow</span>
+          <div class="card-hover-border"></div>
+        </a>
+
+      </div>
+
+      <!-- 11. Bottom Signature Line -->
+      <div class="studio-bottom-signature reveal-fade-up" style="--delay: 0.35s;">
+        <span class="status-pulse-dot"></span>
+        <span class="sig-text">AVAILABLE FOR CREATIVE WORK • 2026</span>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- MINIMAL FOOTER -->
+  </section>
+
+  <!-- ==========================================================================
+       FINAL DARK FOOTER SECTION — "NOSHEEN" SIGNATURE
+       ========================================================================== -->
+  <!-- ==========================================================================
+       FINAL CREATIVE SIGNATURE FOOTER — "NOSHEEN" CREATIVE SIGNATURE STRIP
+       ========================================================================== -->
+  <!-- ==========================================================================
+       FINAL CREATIVE SIGNATURE FOOTER — POLISHED "NOSHEEN" SIGNATURE STRIP
+       ========================================================================== -->
+  <footer class="creative-signature-footer polished-sig-footer" id="footer">
+    
+    <!-- Giant Faded Background Signature "NOSHEEN" -->
+    <div class="sig-bg-text-wrap" aria-hidden="true">
+      <span class="sig-bg-text" id="footer-sig-text">N O S H E E N</span>
+    </div>
+
+    <!-- Soft Radial Teal Aura Glow -->
+    <div class="sig-aura-glow"></div>
+
+    <!-- Subtle Dark Particle Canvas Backdrop -->
+    <canvas id="dark-footer-canvas" class="dark-footer-canvas"></canvas>
+
+    <div class="creative-sig-container polished-container">
+      
+      <!-- Top Header: Tagline + Purpose Subtitle -->
+      <div class="sig-top-header reveal-fade-up">
+        <div class="sig-top-label">
+          <span>UI / UX DESIGNER</span>
+          <span class="label-dot">·</span>
+          <span>CREATIVE THINKER</span>
+        </div>
+        <p class="sig-purpose-subtitle">Designing with purpose. Creating with passion.</p>
+      </div>
+
+      <!-- Middle Signature Phrase (Over giant NOSHEEN) -->
+      <div class="sig-phrase-wrap reveal-fade-up" style="--delay: 0.08s;">
+        <p class="sig-phrase-text">
+          <span class="teal-crafting">Crafting</span> digital experiences with creativity <span class="sig-sparkle">✦</span>
+        </p>
+      </div>
+
+      <!-- Main Navigation, Status & Social Row -->
+      <div class="sig-nav-social-row reveal-fade-up" style="--delay: 0.14s;">
+        
+        <!-- Left: Pulsing Availability Status Indicator -->
+        <div class="sig-status-indicator">
+          <span class="status-pulse-dot"></span>
+          <span class="status-text">Available for creative projects</span>
+        </div>
+
+        <!-- Center: Unique Mini Navigation -->
+        <nav class="sig-mini-nav" aria-label="Footer Navigation">
+          <a href="#home" class="sig-nav-link">HOME</a>
+          <span class="sig-nav-dot">·</span>
+          <a href="#about" class="sig-nav-link">ABOUT</a>
+          <span class="sig-nav-dot">·</span>
+          <a href="#projects" class="sig-nav-link">WORK</a>
+          <span class="sig-nav-dot">·</span>
+          <a href="#contact" class="sig-nav-link">CONNECT</a>
+        </nav>
+
+        <!-- Right: Social Icons -->
+        <div class="sig-social-icons">
+          <a href="https://www.instagram.com/uxfl.ow?igsh=MTQzaGRoeTdobmpraw%3D%3D" target="_blank" rel="noopener noreferrer" class="sig-social-btn social-instagram" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/nosheen-yousaf-b77180422/" target="_blank" rel="noopener noreferrer" class="sig-social-btn social-linkedin" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.behance.net/nosheenyousaf" target="_blank" rel="noopener noreferrer" class="sig-social-btn social-behance" aria-label="Behance">
+            <i class="fa-brands fa-behance"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Thin Horizontal Divider Line -->
+      <div class="sig-divider-line"></div>
+
+      <!-- Bottom Copyright & Credit Row + Back To Top -->
+      <div class="sig-bottom-row reveal-fade-up" style="--delay: 0.18s;">
+        
+        <div class="sig-copyright-box">
+          <p class="sig-copyright-main">© 2026 Nosheen Yousaf</p>
+          <p class="sig-copyright-sub">All rights reserved.</p>
+        </div>
+
+        <div class="sig-credit-box">
+          <p class="sig-credit-text">Crafted with <span class="teal-heart">♥</span> creativity & curiosity</p>
+        </div>
+
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top -->
+  <button type="button" id="back-to-top" class="to-top" aria-label="Back to top">
+    <svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="22" pathLength="100"/>
+    </svg>
+    <svg class="to-top-arrow" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6"/>
+    </svg>
+  </button>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
